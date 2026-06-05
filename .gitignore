@@ -2,5 +2,9 @@
 .idea/
 .vscode/
 
+# Dependencies / build outputs
+node_modules/
+*.vsix
+
 # macOS
 .DS_Store
