@@ -3,6 +3,7 @@
   "displayName": "Starlight",
   "description": "Lightweight Starlark syntax highlighting for Bazel files.",
   "version": "0.0.1",
+  "publisher": "ByoungchanLee",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
